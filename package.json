@@ -1,0 +1,10 @@
+{
+  "name": "tidal-filter-player",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Makes TIDAL desktop playback of a filtered track list follow the displayed filtered rows.",
+  "license": "MIT",
+  "dependencies": {
+    "@electron/asar": "4.3.4"
+  }
+}
